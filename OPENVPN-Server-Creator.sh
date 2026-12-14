@@ -9,8 +9,8 @@ apk update
 clear
 #Recuperationdesdonnees
 read -p "Entrer l'adresse IP Exterieure de la box [a.b.c.d]: " ipbox
-read -p "Entrer le port Exterieur de la box pour le VPN: " portext
-read -p "Entrer le port d'écoute du vpn: " portint
+read -p "Entrer le port Exterieur de la box pour le VPN [1194]: " portext
+read -p "Entrer le port d'écoute du vpn [1194]: " portint
 echo
 read -s -p "Entrer votre mode passe pour l autorité de certification (a bien garder pour faire les certificats): " passca
 echo
