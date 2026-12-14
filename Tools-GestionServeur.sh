@@ -24,7 +24,7 @@ while true; do
 
     case $choix in
         0)
-            echo "Liste des certificats existants"
+            echo "Liste des certificats existants dans /etc/openvpn "
             cd /etc/openvpn
             ls *.ovpn  
             read -p "Appuyez sur Entrée pour continuer..."
