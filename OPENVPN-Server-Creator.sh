@@ -180,6 +180,7 @@ port     = '$portint'
 protocol = udp
 filter   = openvpn
 logpath  = /var/log/messages
+backend = polling
 maxretry = 3
 findtime = 600
 bantime  = 3600
@@ -190,7 +191,7 @@ action  = iptables-multiport[name=OpenVPN, port='$portint', protocol=udp]
 enabled = true
 port    = ssh
 logpath = /var/log/messages
-backend = %(sshd_backend)s
+backend = polling
 # Ajout de l action MQTT :
 action  = iptables-multiport[name=SSH, port="ssh", protocol=tcp]
           mqtt-notify[name=ssh]
@@ -202,6 +203,7 @@ cat <<EOF
 [openvpn]
 enabled  = true
 port     = '$portint'
+backend = polling
 protocol = udp
 filter   = openvpn
 logpath  = /var/log/messages
@@ -214,7 +216,7 @@ action  = iptables-multiport[name=OpenVPN, port='$portint', protocol=udp]
 enabled = true
 port    = ssh
 logpath = /var/log/messages
-backend = %(sshd_backend)s
+backend = polling
 # Ajout de l action MQTT :
 action  = iptables-multiport[name=SSH, port="ssh", protocol=tcp]
 EOF
