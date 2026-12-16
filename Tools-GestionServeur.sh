@@ -124,7 +124,9 @@ exit 0
             sudo fail2ban-client status "$jail"
             done
             read -p "entrer l'adresse IP à liberer :" ipaddress
+            if [ -n "$ipaddress" ]; then
             fail2ban-client unban $ipaddress
+            fi
             read -p "Appuyer sur la touche entrée ... "
             ;;
          5)
@@ -134,7 +136,9 @@ exit 0
             sudo fail2ban-client status "$jail" | grep "Banned IP list"
             done
             read -p "entrer l'adresse IP à liberer :" ipaddress
+            if [ -n "$ipaddress" ]; then
             fail2ban-client unban $ipaddress
+            fi
             read -p "Appuyer sur la touche entrée ... "
             ;;
          6)
