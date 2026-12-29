@@ -142,7 +142,7 @@ exit 0
             read -p "Appuyer sur la touche entrée ... "
             ;;
          6)
-            netstat - an
+            netstat -tuln
             read -p "Appuyez sur Entrée pour continuer..."
             ;;
          7)
